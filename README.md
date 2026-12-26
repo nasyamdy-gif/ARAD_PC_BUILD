@@ -1,2 +1,2 @@
-24 dec 2026 - 25 dec 2026
+24 dec 2026 - 26 dec 2026
 I forgot to commit on github desktop. I implemented plane detection and world tracking (semi sucessful). Place in AR world still moves away from camera. PC that is spawned when user taps plane also moves away from camera view.I also added TapAndTouch, from older now not used script TapToPlace, (placement, rotate, pinch zoom, part info, reset) and PCUserInterface. The Current issue is plane detection and PC placement are unreliable, so cannot test out other features
